@@ -126,3 +126,10 @@ footer {
   color: var(--muted);
 }
 footer a { color: var(--muted); }
+
+/* WoodWright pages (<body class="woodwright">): walnut and pale oak from its icon. */
+.woodwright { --accent: #8b5533; }
+@media (prefers-color-scheme: dark) {
+  .woodwright { --accent: #dcae74; }
+  .woodwright .contact { color: #1b1712; }
+}
