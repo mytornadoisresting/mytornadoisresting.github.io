@@ -133,3 +133,10 @@ footer a { color: var(--muted); }
   .woodwright { --accent: #dcae74; }
   .woodwright .contact { color: #1b1712; }
 }
+
+/* Spells & Spires pages (<body class="spells-and-spires">): violet and gold from its icon. */
+.spells-and-spires { --accent: #5b3fa8; }
+@media (prefers-color-scheme: dark) {
+  .spells-and-spires { --accent: #f5b935; }
+  .spells-and-spires .contact { color: #141124; }
+}
